@@ -1,0 +1,48 @@
+[
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": ["doubleclick.net", "googleadservices.com", "googlesyndication.com", "googletagservices.com", "google-analytics.com", "googletagmanager.com", "adservice.google.com", "ad.doubleclick.net", "static.doubleclick.net"]
+    },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": { "url-filter": "https?://[^/]*\\.googlevideo\\.com/.*&oad=" },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": { "url-filter": "https?://[^/]*\\.googlevideo\\.com/.*ctier=L" },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": { "url-filter": "https?://(www|m)\\.youtube\\.com/api/stats/ads.*" },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": { "url-filter": "https?://(www|m)\\.youtube\\.com/pagead/.*" },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": { "url-filter": "https?://(www|m)\\.youtube\\.com/ptracking.*" },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": { "url-filter": "https?://(www|m)\\.youtube\\.com/get_midroll_info.*" },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": { "url-filter": "https?://(www|m)\\.youtube\\.com/get_video_info.*ad_module.*" },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": { "url-filter": "https?://(www|m)\\.youtube\\.com/youtubei/v1/log_event.*" },
+    "action": { "type": "block" }
+  },
+  {
+    "trigger": { "url-filter": ".*", "if-domain": ["*youtube.com"] },
+    "action": {
+      "type": "css-display-none",
+      "selector": "ytd-rich-shelf-renderer[is-shorts], ytd-reel-shelf-renderer, ytd-shorts, ytm-shorts-lockup-view-model, ytm-shorts-lockup-view-model-v2, ytm-reel-shelf-renderer, ytm-rich-section-renderer[data-content-type='shorts'], ytm-pivot-bar-item-renderer[tab-identifier='FEshorts'], ytd-mini-guide-entry-renderer[aria-label*='Shorts' i], ytd-guide-entry-renderer[title*='Shorts' i], tp-yt-paper-tab[aria-label*='Shorts' i], a[title*='Shorts' i][href^='/shorts'], a[href^='/shorts/'], a[href='/shorts'], ytd-display-ad-renderer, ytd-promoted-sparkles-text-search-renderer, ytd-promoted-video-renderer, ytd-ad-slot-renderer, ytd-banner-promo-renderer, ytd-statement-banner-renderer, ytd-in-feed-ad-layout-renderer, ytd-action-companion-ad-renderer, ytd-merch-shelf-renderer, ytm-promoted-sparkles-web-renderer, ytm-companion-slot, ytm-companion-ad-renderer, ytm-promoted-video-renderer, ytm-banner-promo-renderer, ytm-display-ad-renderer, ytm-mealbar-promo-renderer, ytm-statement-banner-renderer, .ytp-ad-module, .ytp-ad-overlay-slot, .ytp-ad-text-overlay, .ytp-ad-overlay-container, .ytp-ad-image-overlay, .ytp-suggested-action, .ytp-ce-element, .ytp-endscreen-content, .ytp-pause-overlay, .video-ads, #player-ads, #masthead-ad, #panels"
+    }
+  }
+]
